@@ -236,7 +236,7 @@ mod tests {
     #[test]
     fn test_provider_default_model_not_empty() {
         for provider in Provider::ALL {
-            assert!(!provider.default_model().is_empty());
+            assert_ne!(provider.default_model(), "");
         }
     }
 
