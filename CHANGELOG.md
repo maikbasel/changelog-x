@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/maikbasel/changelog-x/compare/v0.2.1...v0.2.2) (2026-12-13)
+
+
+### Bug Fixes
+
+* **release:** build Apple Silicon on macos-15 ([#95](https://github.com/maikbasel/changelog-x/issues/95)) ([2c0a696](https://github.com/maikbasel/changelog-x/commit/2c0a69633c9f2b30de9f3003e950c5d5e4006d61))
+
 ## [0.2.1](https://github.com/maikbasel/changelog-x/compare/v0.2.0...v0.2.1) (2026-12-13)
 
 
