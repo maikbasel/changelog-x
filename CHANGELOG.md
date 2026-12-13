@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/maikbasel/changelog-x/compare/v0.2.0...v0.2.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** resolve RustSec advisories via dependency updates ([#93](https://github.com/maikbasel/changelog-x/issues/93)) ([2f1a79e](https://github.com/maikbasel/changelog-x/commit/2f1a79ea9abeba868f7943f13b36f2178d917939))
+
 ## [0.2.0](https://github.com/maikbasel/changelog-x/compare/v0.1.1...v0.2.0) (2026-07-30)
 
 
