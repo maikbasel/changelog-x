@@ -118,7 +118,7 @@ fn find_latest_tag(
     let mut latest_name: Option<String> = None;
     let mut latest_time: Option<i64> = None;
 
-    for tag_name in tags.iter().flatten() {
+    for tag_name in tags.iter().filter_map(|r| r.ok().flatten()) {
         if let Some(pat) = tag_pattern
             && !pat.is_match(tag_name)
         {
@@ -179,7 +179,7 @@ fn collect_tags(
 
     let mut map = HashMap::new();
 
-    for name in tag_names.iter().flatten() {
+    for name in tag_names.iter().filter_map(|r| r.ok().flatten()) {
         if let Some(pat) = tag_pattern
             && !pat.is_match(name)
         {
