@@ -1,18 +1,9 @@
 [advisories]
 version = 2
 db-path = "~/.cargo/advisory-db"
-ignore = [
-    # Unmaintained transitive deps with no upstream fix. Both reach us only through
-    # git-cliff-core, which still requires bincode 2 and rust-embed. Revisit 2026-10-01.
-    { id = "RUSTSEC-2025-0141", reason = "bincode via git-cliff-core - transitive" },
-    { id = "RUSTSEC-2024-0370", reason = "proc-macro-error via git-cliff-core/rust-embed - transitive" },
-    # git2 unsoundness is fixed in 0.21, but git-cliff-core requires ^0.20.3, so git2
-    # 0.20 stays in the lockfile regardless of what this crate depends on directly.
-    # Neither Remote::list() nor blame_buffer() is called anywhere in this crate.
-    # Revisit when git-cliff-core moves to git2 0.21.
-    { id = "RUSTSEC-2026-0183", reason = "git2 Remote::list() unsoundness - unused API, pinned by git-cliff-core" },
-    { id = "RUSTSEC-2026-0184", reason = "git2 BlameHunk signature unsoundness - unused API, pinned by git-cliff-core" },
-]
+# cargo-deny reports none of the advisories in .cargo/audit.toml
+# (unmaintained/unsound checks only flag workspace crates by default).
+ignore = []
 
 [licenses]
 version = 2

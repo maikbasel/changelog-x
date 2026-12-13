@@ -225,6 +225,7 @@ impl ChangelogGenerator {
                         submodule_commits: HashMap::new(),
                         statistics: None,
                         extra: None,
+                        bump_type: None,
                     });
                 }
 
@@ -251,6 +252,7 @@ impl ChangelogGenerator {
                 submodule_commits: HashMap::new(),
                 statistics: None,
                 extra: None,
+                bump_type: None,
             });
         }
 
@@ -268,6 +270,8 @@ impl ChangelogGenerator {
         CliffConfig {
             changelog: CliffChangelogConfig {
                 header: Some(String::from("# Changelog\n")),
+                header_marker: CliffChangelogConfig::default().header_marker,
+                format: false,
                 body: Self::default_body_template(),
                 footer: None,
                 trim: true,
@@ -276,6 +280,8 @@ impl ChangelogGenerator {
                 output: Some(PathBuf::from(&self.config.output)),
             },
             git: GitConfig {
+                processing_order: None,
+                limit_tags: None,
                 conventional_commits: true,
                 filter_unconventional: true,
                 split_commits: false,

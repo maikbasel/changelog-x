@@ -1,0 +1,19 @@
+# Advisories with no fixed upgrade available. Each one reaches the
+# lockfile through a transitive dependency. Revisit by 2027-06-13.
+[advisories]
+ignore = [
+    # memmap2 0.5 unsound: pulled in by cacache 13 (mmap feature) via git-cliff-core 2.14.2
+    "RUSTSEC-2026-0186",
+    # Unmaintained, via git-cliff-core
+    "RUSTSEC-2025-0141", # bincode
+    "RUSTSEC-2026-0542", # humantime via humantime-serde
+    # Unmaintained, via tera 1 (direct) and git-cliff-core
+    "RUSTSEC-2026-0543", # chrono
+    "RUSTSEC-2026-0555", # chrono-tz
+    "RUSTSEC-2026-0559", # chrono-tz-build
+    # Unmaintained, locked only for keyring's optional async-secret-service
+    # feature; not compiled into the binary (sync-secret-service is used)
+    "RUSTSEC-2026-0370", # zvariant
+    "RUSTSEC-2026-0371", # zbus_names
+    "RUSTSEC-2026-0372", # zvariant_derive
+]
