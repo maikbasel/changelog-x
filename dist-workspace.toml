@@ -30,3 +30,7 @@ publish-jobs = ["homebrew"]
 [dist.dependencies.apt]
 libdbus-1-dev = '*'
 pkg-config = '*'
+
+# GitHub retired the macos-14 image that dist 0.30.3 picks for Apple Silicon.
+[dist.github-custom-runners]
+aarch64-apple-darwin = "macos-15"
