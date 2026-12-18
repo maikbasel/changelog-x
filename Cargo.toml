@@ -23,7 +23,7 @@ git-cliff-core = "2"
 git-conventional = "1.0"
 
 # AI integration
-genai = "0.5"
+genai = "0.7"
 
 # Interactive prompts
 inquire = { version = "0.9", features = ["editor"] }
